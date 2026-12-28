@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-28",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore?date=2026-10-27%202026-12-26&q=undefined%2Cundefined%2Cundefined%2Cundefined%2Cundefined&hl=en-US",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Emerging 2027 Planning & AI Sales Demand",
+    "ko": "떠오르는 2027 계획·AI 세일즈 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-27",
+      "2026-12-26"
+    ],
+    "prev": [
+      "2026-10-27",
+      "2026-11-25"
+    ]
+  },
+  "metric": "Google Trends search interest index (five queries compared, 61-day peak = 100), 30-day daily average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 61일 최고치=100), 30일 일 평균",
+  "tested": 45,
+  "note": "Google Trends search interest, five queries compared on one scale (61-day peak = 100): average of the last 30 days (Nov 27 - Dec 26, 2026) vs the previous 30 days (Oct 27 - Nov 25, 2026). 45 queries measured on 2026-12-28 across the causal-AI / promotion-measurement pool and the creator / AI-companion pool. Shown: the five Cozl Labs-relevant queries that rise month over month with a fully reported previous period and a rise that holds through the final two weeks. Excluded: low-volume terms whose previous period is mostly zeros (uplift modeling, uplift modelling, incrementality testing, marketing trends 2027, social media trends 2027) and one-off spikes (causal machine learning, virtual influencer, vision board 2027).",
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "2027 predictions",
+      "en": "2027 predictions",
+      "ko": "2027 예측",
+      "shortEn": "2027 predictions",
+      "shortKo": "2027 예측",
+      "prev": 6.4,
+      "last": 20.1,
+      "growth": 213,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "ai sales agent",
+      "en": "AI sales agent",
+      "ko": "AI 영업 에이전트",
+      "shortEn": "AI sales agent",
+      "shortKo": "AI 영업 에이전트",
+      "prev": 1.3,
+      "last": 3.2,
+      "growth": 142.5,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "2027 goals",
+      "en": "2027 goals",
+      "ko": "2027 목표",
+      "shortEn": "2027 goals",
+      "shortKo": "2027 목표",
+      "prev": 1,
+      "last": 2.4,
+      "growth": 140,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "2027 budget",
+      "en": "2027 budget",
+      "ko": "2027 예산",
+      "shortEn": "2027 budget",
+      "shortKo": "2027 예산",
+      "prev": 14.4,
+      "last": 24.9,
+      "growth": 73.3,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "2027 trends",
+      "en": "2027 trends",
+      "ko": "2027 트렌드",
+      "shortEn": "2027 trends",
+      "shortKo": "2027 트렌드",
+      "prev": 4.5,
+      "last": 7.1,
+      "growth": 55.9,
+      "breakout": false
+    }
+  ]
+}

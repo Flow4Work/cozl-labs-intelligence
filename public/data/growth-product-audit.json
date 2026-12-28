@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-28",
+  "source": "https://cozl.ai",
+  "sourceRead": "2026-12-28T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 10676,
+  "perkOpens": 6422,
+  "registeredUsers": 10676,
+  "livePerks": 64,
+  "monthlyVisitors": 0,
+  "monthlyOpens": 0,
+  "catalogueCount": 7,
+  "top": [],
+  "issues": [
+    {
+      "id": "homepage-product-split",
+      "severity": "high",
+      "url": "https://cozl.ai/",
+      "title": "Homepage sells promotion simulation on 'digital twins', while the only installable product is a Shopify + Klaviyo app",
+      "titleKo": "홈페이지는 '디지털 트윈 프로모션 시뮬레이션'을 내세우지만, 실제로 설치 가능한 제품은 쇼피파이·클라비요 앱뿐",
+      "reproduce": "Open https://cozl.ai/ as a first-time visitor, read the hero and scan the page, then open https://cozl.ai/about.",
+      "reproduceKo": "처음 방문한 것처럼 https://cozl.ai/를 열어 히어로 문구와 페이지 전체를 보고, 이어서 https://cozl.ai/about을 연다.",
+      "observed": "Hero: 'Cozl Labs simulates your promotion on a digital twin of every customer before you send it.' CTA 'Simulate a campaign'. No price appears anywhere on the homepage and there is no pricing link in the nav or footer; https://cozl.ai/pricing returns 404. The About page says the product is Cozl Offers, 'a Shopify app ... if you use Klaviyo sign-up forms', and that the fee is 10% of incremental value.",
+      "observedKo": "히어로는 '고객 모두의 디지털 트윈 위에서 발송 전 프로모션을 시뮬레이션한다'는 문구와 'Simulate a campaign' 버튼. 홈페이지 어디에도 가격이 없고 내비·푸터에 가격 링크도 없다(https://cozl.ai/pricing는 404). 반면 /about은 실제 제품이 '클라비요 회원가입 폼을 쓰는 쇼피파이 앱 Cozl Offers'이며 수수료는 증분 가치의 10%라고 적는다.",
+      "impact": "A brand arriving from search or LinkedIn cannot tell within one screen what it can actually buy, whether it qualifies (Shopify + Klaviyo only) or what it costs; enterprise CRM/CDP buyers are attracted by the copy but cannot see a product, and Shopify merchants may never reach /welcome-discounts.",
+      "impactKo": "검색이나 링크드인으로 유입된 브랜드는 첫 화면에서 실제로 무엇을 살 수 있는지, 자격 요건이 되는지(쇼피파이+클라비요 전용), 비용이 얼마인지 알 수 없다. CRM/CDP를 쓰는 대형 브랜드가 문구에 끌려 오지만 제품은 안 보이고, 쇼피파이 소상공인은 /welcome-discounts 페이지까지 가지 못할 수 있다.",
+      "recommendation": "Lead the homepage with Cozl Offers (who it is for: Shopify stores on Klaviyo; price: 10% of incremental value, $0/month; 2-minute setup) and give CRM/CDP promotion analysis its own 'for larger brands' path with a separate CTA; add a visible Pricing link.",
+      "recommendationKo": "홈페이지 첫 화면을 Cozl Offers 중심으로 재구성하라(대상: 클라비요를 쓰는 쇼피파이 스토어, 가격: 증분 가치의 10%·월 고정비 0원, 세팅 2분). CRM/CDP 프로모션 분석은 '대형 브랜드용' 별도 경로와 별도 CTA로 분리하고, 가격 링크를 내비게이션에 노출하라.",
+      "screenshot": null
+    },
+    {
+      "id": "free-trial-is-lead-form",
+      "severity": "high",
+      "url": "https://cozl.ai/try",
+      "title": "'Try it free' opens a 7-field sales form, not a trial",
+      "titleKo": "'무료 체험'은 체험이 아니라 7개 항목 영업 폼이다",
+      "reproduce": "Click 'Try it free' in the main nav (or 'Simulate a campaign' on the homepage) and look at the only form on https://cozl.ai/try.",
+      "reproduceKo": "상단 내비의 'Try it free'(또는 홈의 'Simulate a campaign')를 클릭해 https://cozl.ai/try의 유일한 폼을 확인한다.",
+      "observed": "The /try page is a 2,014-character landing page with a video credit ('Music: Fortuna by TENETRUNNER') and a single form: First name, Last name, Company, Phone number, Work email, 'Which promotion should we start with?', 'How did you hear about Cozl Labs? (optional)', button 'Start my free trial'. No self-serve signup, sample report, dashboard screenshot or instant estimate is offered; the same is true of 'Get set up' on /welcome-discounts (anchor #enquire).",
+      "observedKo": "/try 페이지는 영상 크레딧 한 줄과 폼 하나뿐이다. 항목은 이름·성·회사·전화번호·업무 이메일·'어떤 프로모션부터 시작할까요?'·유입 경로(선택)이고 버튼은 'Start my free trial'. 셀프 가입, 샘플 리포트, 대시보드 스크린샷, 즉시 견적은 없다. /welcome-discounts의 'Get set up'도 같은 폼(#enquire)으로 연결된다.",
+      "impact": "'Free trial' promises an instant try, so asking for a phone number and employer before any value is shown contradicts the promise; conversion will be far below a self-serve trial and the team cannot tell buyers from tyre-kickers.",
+      "impactKo": "'무료 체험'이라는 말은 즉시 써 볼 수 있다는 뜻인데, 아무 가치를 보여 주기 전에 전화번호와 회사명을 요구하는 것은 약속과 어긋난다. 전환율이 셀프서비스 체험보다 크게 낮아지고, 영업팀도 실제 구매자를 구분하기 어렵다.",
+      "recommendation": "Give a low-friction first step: an interactive simulator or sample incrementality report for one past promotion after an email-only signup, with phone/company asked only at demo booking; state turnaround ('results emailed after analysis') next to the button.",
+      "recommendationKo": "첫 단계의 장벽을 낮춰라. 이메일만 받고 지난 프로모션 하나에 대한 샘플 증분 리포트나 인터랙티브 시뮬레이터를 먼저 보여 주고, 전화번호·회사명은 데모 예약 시에만 받아라. 버튼 옆에는 결과까지 걸리는 시간을 명시하라.",
+      "screenshot": null
+    },
+    {
+      "id": "proof-gap",
+      "severity": "medium",
+      "url": "https://cozl.ai/welcome-discounts",
+      "title": "No named customer or case study; dashboard is a 'demo store' and the headline numbers come from third-party studies",
+      "titleKo": "고객사명·사례 연구가 없고, 대시보드는 '데모 스토어'이며 핵심 수치는 외부 연구에서 온 것",
+      "reproduce": "Read https://cozl.ai/, https://cozl.ai/welcome-discounts and https://cozl.ai/evidence looking for a customer logo, quote or case study.",
+      "reproduceKo": "https://cozl.ai/, https://cozl.ai/welcome-discounts, https://cozl.ai/evidence에서 고객 로고·후기·사례 연구를 찾아본다.",
+      "observed": "Social proof is team credentials ('From a team that has worked and taught at: Cambridge, Oxford, Stanford, MIT, Google, BCG X, Alan Turing Institute'). The 46% figure is Alibaba's randomised experiment (Zhang et al., 2020); DoorDash and Dunnhumby are also cited. The product dashboard is 'shown with our demo store'. No customer name, testimonial, case study or logo appears on any page, and no Shopify App Store listing link is present (no href to apps.shopify.com anywhere).",
+      "observedKo": "신뢰 요소는 팀 이력(케임브리지·옥스퍼드·스탠퍼드·MIT·구글·BCG X·앨런 튜링 연구소 출신)뿐이다. 46%는 알리바바의 무작위 실험(Zhang et al., 2020) 수치이고 도어대시·던험비 데이터도 인용된다. 대시보드 이미지는 '데모 스토어로 보여 주는 화면'이다. 어느 페이지에도 고객사명·후기·사례·로고가 없고, 쇼피앱스토어(apps.shopify.com) 링크도 없다.",
+      "impact": "To use Cozl Offers a brand must install a script that issues single-use discount codes and feed order data; without a single named pilot or App Store listing, the risk of being the first customer outweighs the modelled $60k–$130k saving.",
+      "impactKo": "Cozl Offers를 쓰려면 일회용 할인 코드를 발급하는 스크립트를 설치하고 주문 데이터를 넘겨야 하는데, 파일럿 사례나 앱스토어 등록조차 없으면 모델이 제시하는 연 6만~13만 달러 절감보다 '첫 고객이 되는 위험'이 더 크게 느껴진다.",
+      "recommendation": "Publish one or two pilot results (named or as an anonymised '2,000 welcome orders/month DTC brand') with control-group method, link the Shopify App Store listing as soon as it exists, and label every number as 'Cozl result' vs 'external study' on the same screen.",
+      "recommendationKo": "대조군 방법론과 함께 파일럿 결과 1~2건을 공개하라(실명 또는 '월 웰컴 주문 2,000건의 DTC 브랜드'처럼 익명화). 앱스토어 등록이 되면 즉시 링크를 걸고, 같은 화면에서 각 수치가 '코즐 자체 결과'인지 '외부 연구'인지 라벨을 붙여라.",
+      "screenshot": null
+    },
+    {
+      "id": "receipt-gated-by-form",
+      "severity": "medium",
+      "url": "https://cozl.ai/",
+      "title": "Homepage savings calculator gates the printable receipt behind name, company, phone and work email",
+      "titleKo": "홈페이지 절감 계산기가 인쇄용 영수증을 이름·회사·전화·이메일 입력 뒤에 가둔다",
+      "reproduce": "On https://cozl.ai/ scroll to 'How much can you save?', pick Ecommerce & D2C, Under $20m, accept $1.0m promotion spend, Next, keep 30% targeted, then click Next again.",
+      "reproduceKo": "https://cozl.ai/에서 'How much can you save?' 섹션으로 내려가 Ecommerce & D2C → Under $20m → 프로모션 지출 $1.0m → Next → 타깃 비중 30% → Next를 차례로 선택한다.",
+      "observed": "After the fourth question the receipt shows 'SPENT ON BUYERS COMING ANYWAY $329k' and 'KEEP WITH CAUSAL TARGETING $147k–$315k', then 'TO PRINT YOUR RECEIPT, FILL IN: FIRST NAME / LAST NAME / COMPANY / PHONE / WORK EMAIL' with a 'PRINT MY RECEIPT' button. The only other link is 'try our tool free', which goes to the /try lead form.",
+      "observedKo": "네 번째 질문까지 답하면 영수증에 '원래 살 고객에게 쓴 돈 $329k', '인과 타기팅으로 지킬 수 있는 금액 $147k~$315k'가 표시된 뒤, '영수증을 인쇄하려면 이름·성·회사·전화번호·업무 이메일을 입력하라'는 안내와 'PRINT MY RECEIPT' 버튼이 나온다. 다른 링크는 /try 영업 폼으로 가는 'try our tool free'뿐이다.",
+      "impact": "The calculator is the site's best-qualifying lead magnet, but the promised deliverable (the receipt) costs five personal fields including a phone number; many visitors will abandon or enter dummy data, and the tool cannot be shared internally without the gate.",
+      "impactKo": "계산기는 사이트에서 가장 전환율 높은 리드 도구인데, 약속한 결과물(영수증)을 받으려면 전화번호를 포함한 개인 항목 5개를 입력해야 한다. 방문자가 이탈하거나 가짜 정보를 넣게 되고, 사내 공유용으로도 쓰기 어렵다.",
+      "recommendation": "Show the full estimate and offer a PDF/print view before asking for anything; make the form an optional 'email me this receipt' step and drop the phone field.",
+      "recommendationKo": "어떤 정보도 요구하기 전에 전체 추정치와 PDF·인쇄 보기를 먼저 제공하라. 폼은 '이 영수증을 메일로 받기' 같은 선택 단계로 바꾸고 전화번호 항목은 빼라.",
+      "screenshot": null
+    },
+    {
+      "id": "pricing-buried",
+      "severity": "low",
+      "url": "https://cozl.ai/welcome-discounts",
+      "title": "Success-fee pricing (10% of incremental value) is buried on two sub-pages and there is no pricing page",
+      "titleKo": "성과 수수료(증분 가치의 10%)가 하위 페이지 두 곳에만 묻혀 있고 가격 페이지가 없다",
+      "reproduce": "Look for pricing in the main nav and footer of https://cozl.ai/, then open https://cozl.ai/pricing and then the /about FAQ.",
+      "reproduceKo": "https://cozl.ai/ 상단 내비와 푸터에서 가격을 찾아본 뒤 https://cozl.ai/pricing와 https://cozl.ai/about를 연다.",
+      "observed": "Nav is 'How it works, Evidence, Blog, Try it free'; footer 'Product' is 'How it works, Welcome discounts for Shopify, Savings calculator, Free tools, Book a demo'. https://cozl.ai/pricing returns 404. The fee model appears only on /welcome-discounts ('$0 a month ... 10% of the incremental value') and in the /about FAQ ('10% of the incremental value, measured against a control group, and nothing if there isn't any').",
+      "observedKo": "내비는 'How it works·Evidence·Blog·Try it free', 푸터 'Product'는 'How it works·Welcome discounts for Shopify·Savings calculator·Free tools·Book a demo'뿐이다. https://cozl.ai/pricing는 404다. 수수료 모델은 /welcome-discounts('월 $0, 증분 가치의 10%')와 /about FAQ('대조군 대비 증분 가치의 10%, 없으면 0원')에만 나온다.",
+      "impact": "Buyers comparing Cozl with monthly SaaS competitors (Justuno $59/mo, Intelligems $69/mo, Wisepops €599/mo) cannot find the model from the main journey, and when they do, a success fee needs an example to feel cheaper than a subscription.",
+      "impactKo": "월 구독형 경쟁자(저스트우노 월 $59, 인텔리젬스 월 $69, 와이즈팝스 월 €599)와 비교하는 구매자는 주요 동선에서 과금 모델을 찾을 수 없고, 찾더라도 성과 수수료가 구독료보다 싸다는 예시가 있어야 납득한다.",
+      "recommendation": "Add a /pricing page (or homepage section) with the 10% model, the worked $6,000 → $600 example, the margin payback guarantee and a side-by-side against monthly popup apps; link it from the nav.",
+      "recommendationKo": "/pricing 페이지(또는 홈 섹션)를 만들어 증분 가치 10% 모델, $6,000→$600 예시, 마진 보전 보장, 월 구독형 팝업 앱과의 비교표를 넣고 내비에서 링크하라.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "Klaviyo accounts scanned",
+      "labelKo": "스캔한 클라비요 계정",
+      "display": "10,676",
+      "value": 10676,
+      "sourceUrl": "https://cozl.ai/research/welcome-discount-survey",
+      "quote": "We read the live sign-up forms in 10,676 Klaviyo accounts, all belonging to Shopify stores."
+    },
+    {
+      "label": "Shopify brands surveyed",
+      "labelKo": "조사한 쇼피파이 브랜드",
+      "display": "6,422",
+      "value": 6422,
+      "sourceUrl": "https://cozl.ai/research/welcome-discount-survey",
+      "quote": "We read the live Klaviyo sign-up popups of 6,422 Shopify brands on 21 December 2026."
+    },
+    {
+      "label": "Discount spend reduction in company's model (LinkedIn claim)",
+      "labelKo": "자사 모델의 할인 지출 절감률(링크드인 발표)",
+      "display": "64%",
+      "value": 64,
+      "sourceUrl": "https://www.linkedin.com/posts/cozl-ai_oxford-stage-part-1-activity-7534559355514380288-5G6V",
+      "quote": "our model can reduce discount spend by 64% while retaining 95% of sales by withholding personalized discounts from customers willing to pay full price."
+    },
+    {
+      "label": "Named team and advisors on site",
+      "labelKo": "사이트에 공개된 팀·자문단 수",
+      "display": "11 (8 team + 3 advisors)",
+      "value": 11,
+      "sourceUrl": "https://cozl.ai/",
+      "quote": "Meet the team at Cozl Labs. Statistics, uplift modelling and retail, from Google, BCG X, Albertsons, Cambridge and the Alan Turing Institute."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "Klaviyo accounts scanned",
+    "registeredUsersKo": "스캔한 클라비요 계정",
+    "perkOpensEn": "Shopify brands surveyed",
+    "perkOpensKo": "조사한 쇼피파이 브랜드",
+    "livePerksEn": "Discount spend reduction in company's model (LinkedIn claim)",
+    "livePerksKo": "자사 모델의 할인 지출 절감률(링크드인 발표)",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

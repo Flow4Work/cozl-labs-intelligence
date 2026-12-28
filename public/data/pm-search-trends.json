@@ -1,0 +1,50 @@
+{
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "collectedAt": "2026-12-28",
+  "periods": {
+    "prior": {
+      "start": "2026-10-29",
+      "end": "2026-11-27"
+    },
+    "recent": {
+      "start": "2026-11-28",
+      "end": "2026-12-27"
+    }
+  },
+  "rows": [
+    {
+      "query": "voucher",
+      "en": "Voucher",
+      "ko": "바우처",
+      "prior": 7.3,
+      "recent": 9.5,
+      "change": 2.2
+    },
+    {
+      "query": "email marketing",
+      "en": "Email marketing",
+      "ko": "이메일 마케팅",
+      "prior": 27.8,
+      "recent": 35.1,
+      "change": 7.3
+    },
+    {
+      "query": "promo code",
+      "en": "Promo code",
+      "ko": "프로모션 코드",
+      "prior": 14.9,
+      "recent": 15.8,
+      "change": 0.9
+    },
+    {
+      "query": "coupon",
+      "en": "Coupon",
+      "ko": "쿠폰",
+      "prior": 14.3,
+      "recent": 14.8,
+      "change": 0.5
+    }
+  ],
+  "note": "Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day averages: Nov 28 - Dec 27, 2026 vs Oct 29 - Nov 27, 2026. Four rising queries from the same 59-query batch: voucher +30.6%, email marketing +26.5%, promo code +6.0%, coupon +4.0%."
+}

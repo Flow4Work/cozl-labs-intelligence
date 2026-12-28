@@ -1,0 +1,563 @@
+{
+  "reviews": [],
+  "ratings": [],
+  "feedback": [],
+  "checkedAt": "2026-12-28",
+  "officialSources": [
+    {
+      "url": "https://cozl.ai/welcome-discounts",
+      "type": "official website"
+    },
+    {
+      "url": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "shp-intelligems-i5752q",
+      "companyId": "intelligems",
+      "company": "Intelligems",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-09-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "You mustn’t install any rubbish software.",
+      "titleI18n": [
+        "You mustn’t install any rubbish software.",
+        "이런 엉터리 소프트웨어는 설치하면 안 됩니다."
+      ],
+      "summary": [
+        "A one-star reviewer says the problem was still not sorted out five days after installing and warns others off the app.",
+        "설치 후 닷새가 지나도 문제가 해결되지 않았다며 다른 판매자들에게 설치를 말리는 1점 리뷰."
+      ],
+      "text": "A one-star reviewer says the problem was still not sorted out five days after installing and warns others off the app.",
+      "topic": "reliability",
+      "url": "https://apps.shopify.com/intelligems/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/intelligems/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-privy-z49x0x",
+      "companyId": "privy",
+      "company": "Privy",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-07-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I originally signed up for a monthly plan of $15",
+      "titleI18n": [
+        "I originally signed up for a monthly plan of $15",
+        "처음에는 월 15달러 요금제로 가입했습니다"
+      ],
+      "summary": [
+        "The merchant says they signed up for a $15 monthly plan but was charged $45 a month because of users they say had nothing to do with using the app.",
+        "월 15달러 요금제로 가입했는데 앱 사용과 무관한 사용자 수 때문에 매달 45달러가 청구됐다며 이해할 수 없다고 말하는 리뷰."
+      ],
+      "text": "The merchant says they signed up for a $15 monthly plan but was charged $45 a month because of users they say had nothing to do with using the app.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/privy/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/privy/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-1lvs4o6",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Our French store’s Klaviyo bill has more than tripled, and it only moves one way.",
+      "titleI18n": [
+        "Our French store’s Klaviyo bill has more than tripled, and it only moves one way.",
+        "프랑스 스토어의 Klaviyo 청구서가 세 배 넘게 뛰었고, 한 방향으로만 오릅니다."
+      ],
+      "summary": [
+        "The merchant says Klaviyo bills every emailable profile as active, their bill rose from $150 to $487.50 a month in a year, and a refund request was refused with only account credit offered.",
+        "이메일 수신 가능한 모든 프로필을 활성으로 집계해 1년 만에 월 청구액이 150달러에서 487.50달러로 올랐고, 환불 요청은 거절되고 계정 크레딧만 제안받았다는 주장."
+      ],
+      "text": "The merchant says Klaviyo bills every emailable profile as active, their bill rose from $150 to $487.50 a month in a year, and a refund request was refused with only account credit offered.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-1t3pqyy",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Five years with Klaviyo, and no way to stop overpaying.",
+      "titleI18n": [
+        "Five years with Klaviyo, and no way to stop overpaying.",
+        "Klaviyo를 5년 썼지만 과다 청구를 멈출 방법이 없습니다."
+      ],
+      "summary": [
+        "After suppressing 111,280 profiles to get below 90,000 active profiles, the merchant says they were still charged the 210k tier at $2,300 and were refused a refund.",
+        "활성 프로필을 9만 아래로 줄이려 11만 1,280개를 억제했는데도 21만 티어 2,300달러가 그대로 청구됐고 환불도 거절당했다는 주장."
+      ],
+      "text": "After suppressing 111,280 profiles to get below 90,000 active profiles, the merchant says they were still charged the 210k tier at $2,300 and were refused a refund.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-1wzz22t",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Why did you charge me for subscriptions when I didn’t subscribe to anything?",
+      "titleI18n": [
+        "Why did you charge me for subscriptions when I didn’t subscribe to anything?",
+        "아무것도 구독하지 않았는데 왜 구독료를 청구했나요?"
+      ],
+      "summary": [
+        "The merchant says they were charged for subscriptions after uninstalling the app and asks for the money back.",
+        "앱을 삭제한 뒤에도 구독료가 청구됐다며 환불을 요구하는 리뷰."
+      ],
+      "text": "The merchant says they were charged for subscriptions after uninstalling the app and asks for the money back.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-i4hude",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The account cannot be accessed or recovered, and charges have been incurred without our knowledge.",
+      "titleI18n": [
+        "The account cannot be accessed or recovered, and charges have been incurred without our knowledge.",
+        "계정에 접속하거나 복구할 수 없고, 모르는 사이에 요금이 청구됐습니다."
+      ],
+      "summary": [
+        "The merchant reports being locked out of the account, charged without their knowledge, and unable to reach customer service.",
+        "계정에 접근할 수 없고 알지 못한 요금이 청구됐으며 담당 고객 지원과도 연락이 닿지 않는다고 호소하는 리뷰."
+      ],
+      "text": "The merchant reports being locked out of the account, charged without their knowledge, and unable to reach customer service.",
+      "topic": "support",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-b1153e",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Been using it for years but recently its been getting more difficult to use and little to no support.",
+      "titleI18n": [
+        "Been using it for years but recently its been getting more difficult to use and little to no support.",
+        "몇 년 써왔지만 최근엔 쓰기 어려워졌고 지원도 거의 없습니다."
+      ],
+      "summary": [
+        "A long-time user says the product has become harder to use with little to no support, and cancelled.",
+        "오래 써온 사용자가 최근 사용성이 나빠지고 지원도 거의 없다며 구독을 해지했다는 리뷰."
+      ],
+      "text": "A long-time user says the product has become harder to use with little to no support, and cancelled.",
+      "topic": "support",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-1h2lda7",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "trop compliquer a utiliser ca fait 3 jours je suis dessus et c'est une galere",
+      "titleI18n": [
+        "trop compliquer a utiliser ca fait 3 jours je suis dessus et c'est une galere",
+        "사용하기 너무 복잡합니다. 3일째 씨름 중이고 고역입니다."
+      ],
+      "summary": [
+        "A French-speaking merchant says the app is too complicated to use after three days of trying.",
+        "프랑스어로 3일째 씨름해도 쓸 만큼 간단하지 않다고 토로하는 리뷰."
+      ],
+      "text": "A French-speaking merchant says the app is too complicated to use after three days of trying.",
+      "topic": "onboarding",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-ocle88",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-11-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Free trial is a scam!",
+      "titleI18n": [
+        "Free trial is a scam!",
+        "무료 체험은 사기입니다!"
+      ],
+      "summary": [
+        "The merchant says the free trial gave over-limit notices without letting them really use the app, and warns others off.",
+        "무료 체험 중 앱을 제대로 쓰지도 못한 채 사용 한도 초과 알림을 받았다며 다른 이들에게 주의를 당부하는 리뷰."
+      ],
+      "text": "The merchant says the free trial gave over-limit notices without letting them really use the app, and warns others off.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-4fl60t",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-11-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Don't install their app unless you want to be harassed by them for the rest of your life!!!",
+      "titleI18n": [
+        "Don't install their app unless you want to be harassed by them for the rest of your life!!!",
+        "평생 괴롭힘을 당하고 싶지 않다면 이 앱을 설치하지 마세요!!!"
+      ],
+      "summary": [
+        "After cancelling and uninstalling, the merchant says upgrade warnings keep arriving and calls them an immediate spam generator.",
+        "해지하고 삭제한 뒤에도 업그레이드 경고가 계속 와 즉시 스팸 생성기가 된다고 비난하는 리뷰."
+      ],
+      "text": "After cancelling and uninstalling, the merchant says upgrade warnings keep arriving and calls them an immediate spam generator.",
+      "topic": "trust",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-1fvm06t",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Billing is a trap be very careful with “Active Profiles”",
+      "titleI18n": [
+        "Billing is a trap be very careful with “Active Profiles”",
+        "요금 청구는 함정입니다. “활성 프로필”을 각별히 조심하세요."
+      ],
+      "summary": [
+        "The merchant says profiles they believe were created by bots pushed their active profile count from about 16,000 to 65,000 and triggered a charge of over $900, with repeated support contacts still unresolved.",
+        "봇이 만든 것으로 보이는 프로필 때문에 활성 프로필 수가 약 1만 6천에서 6만 5천으로 뛰어 900달러 넘게 청구됐고, 여러 번 지원을 요청했지만 아직 해결되지 않았다는 내용."
+      ],
+      "text": "The merchant says profiles they believe were created by bots pushed their active profile count from about 16,000 to 65,000 and triggered a charge of over $900, with repeated support contacts still unresolved.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-klaviyo-ac2li4",
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Crazy expensive app",
+      "titleI18n": [
+        "Crazy expensive app",
+        "믿을 수 없이 비싼 앱"
+      ],
+      "summary": [
+        "The reviewer says the app is far too expensive and tells mid-sized and small businesses to try something else first.",
+        "가격이 너무 비싸다며 중소 규모 사업자는 다른 대안을 먼저 찾아보라고 권하는 리뷰."
+      ],
+      "text": "The reviewer says the app is far too expensive and tells mid-sized and small businesses to try something else first.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-shoplift-1n9iguj",
+      "companyId": "shoplift",
+      "company": "Shoplift",
+      "platform": "Shopify App Store",
+      "rating": 1,
+      "date": "2026-11-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Merhaba Shoplift ekibi, yaklaşan Shopify faturamda 99 USD tutarında bir ödeme görünüyor.",
+      "titleI18n": [
+        "Merhaba Shoplift ekibi, yaklaşan Shopify faturamda 99 USD tutarında bir ödeme görünüyor.",
+        "안녕하세요 Shoplift 팀, 다음 Shopify 청구서에 99달러 결제가 찍혀 있습니다."
+      ],
+      "summary": [
+        "A merchant in Turkey says they cancelled and uninstalled 1–2 days after the free trial ended without being able to use the app, and asks for the $99 charge to be reviewed or credited.",
+        "튀르키예 판매자가 무료 체험이 끝나고 1~2일 뒤 구독을 해지하고 앱을 삭제했으며 앱을 쓰지도 못했다며 99달러 청구를 검토해 달라고 요청하는 리뷰."
+      ],
+      "text": "A merchant in Turkey says they cancelled and uninstalled 1–2 days after the free trial ended without being able to use the app, and asks for the $99 charge to be reviewed or credited.",
+      "topic": "pricing",
+      "url": "https://apps.shopify.com/shoplift/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/shoplift/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-shoplift-zdeeox",
+      "companyId": "shoplift",
+      "company": "Shoplift",
+      "platform": "Shopify App Store",
+      "rating": 2,
+      "date": "2026-09-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The product itself works as advertised.",
+      "titleI18n": [
+        "The product itself works as advertised.",
+        "제품 자체는 광고한 대로 작동합니다."
+      ],
+      "summary": [
+        "The reviewer says the tool is capable but session-based pricing gets very expensive on high-traffic stores, and the bigger issue is that a private support email was posted as a screenshot in a Shoplift LinkedIn post.",
+        "제품은 광고대로 작동하지만 트래픽이 많은 스토어에서는 세션 기반 요금이 매우 비싸지고, 더 큰 문제는 비공개 지원 이메일이 Shoplift의 링크드인 게시물에 캡처 이미지로 올라갔다는 점."
+      ],
+      "text": "The reviewer says the tool is capable but session-based pricing gets very expensive on high-traffic stores, and the bigger issue is that a private support email was posted as a screenshot in a Shoplift LinkedIn post.",
+      "topic": "trust",
+      "url": "https://apps.shopify.com/shoplift/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/shoplift/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "shp-elevate-ab-testing-d20hi5",
+      "companyId": "elevate-ab-testing",
+      "company": "Elevate A/B Testing",
+      "platform": "Shopify App Store",
+      "rating": 3,
+      "date": "2026-07-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Se cae a cada rato, es una mierda, pero sirve",
+      "titleI18n": [
+        "Se cae a cada rato, es una mierda, pero sirve",
+        "자꾸 다운됩니다. 형편없지만 쓸 만은 합니다."
+      ],
+      "summary": [
+        "A Spanish-language three-star review says the tool crashes constantly but is still useful.",
+        "스페인어 3점 리뷰로, 자꾸 다운되지만 그래도 쓸 만하다고 평한다."
+      ],
+      "text": "A Spanish-language three-star review says the tool crashes constantly but is still useful.",
+      "topic": "reliability",
+      "url": "https://apps.shopify.com/elevate-ab-testing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "listingUrl": "https://apps.shopify.com/elevate-ab-testing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&ratings%5B%5D=3&sort_by=newest",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "intelligems",
+      "company": "Intelligems",
+      "platform": "Shopify App Store",
+      "rating": 4.8,
+      "reviewCount": 206,
+      "url": "https://apps.shopify.com/intelligems",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 2.9,
+        "2": 0.5,
+        "3": 0.5,
+        "4": 1.5,
+        "5": 94.7
+      },
+      "notes": "Shopify App Store listing shows 4.8 out of 5 from 206 reviews (captured 2026-12-28)."
+    },
+    {
+      "companyId": "optimonk",
+      "company": "OptiMonk",
+      "platform": "Shopify App Store",
+      "rating": 4.8,
+      "reviewCount": 450,
+      "url": "https://apps.shopify.com/optimonk",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 2,
+        "2": 0.7,
+        "3": 1.3,
+        "4": 3.6,
+        "5": 92.4
+      },
+      "notes": "Shopify App Store listing shows 4.8 out of 5 from 450 reviews (captured 2026-12-28)."
+    },
+    {
+      "companyId": "alia",
+      "company": "Alia",
+      "platform": "Shopify App Store",
+      "rating": 4.7,
+      "reviewCount": 112,
+      "url": "https://apps.shopify.com/alia",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 2.7,
+        "2": 0.9,
+        "3": 0,
+        "4": 0,
+        "5": 96.4
+      },
+      "notes": "Shopify App Store listing shows 4.7 out of 5 from 112 reviews (captured 2026-12-28)."
+    },
+    {
+      "companyId": "privy",
+      "company": "Privy",
+      "platform": "Shopify App Store",
+      "rating": 4.5,
+      "reviewCount": 4167,
+      "url": "https://apps.shopify.com/privy",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 4.2,
+        "2": 2.1,
+        "3": 4.6,
+        "4": 14.2,
+        "5": 74.9
+      },
+      "notes": "Shopify App Store listing shows 4.5 out of 5 from 4167 reviews (captured 2026-12-28)."
+    },
+    {
+      "companyId": "klaviyo",
+      "company": "Klaviyo",
+      "platform": "Shopify App Store",
+      "rating": 4.7,
+      "reviewCount": 3543,
+      "url": "https://apps.shopify.com/klaviyo-email-marketing",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 7.9,
+        "2": 1.1,
+        "3": 0.9,
+        "4": 2.3,
+        "5": 87.8
+      },
+      "notes": "Shopify App Store listing shows 4.7 out of 5 from 3543 reviews (captured 2026-12-28)."
+    },
+    {
+      "companyId": "shoplift",
+      "company": "Shoplift",
+      "platform": "Shopify App Store",
+      "rating": 4.7,
+      "reviewCount": 136,
+      "url": "https://apps.shopify.com/shoplift",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 3.7,
+        "2": 0.7,
+        "3": 0.7,
+        "4": 2.9,
+        "5": 91.9
+      },
+      "notes": "Shopify App Store listing shows 4.7 out of 5 from 136 reviews (captured 2026-12-28)."
+    },
+    {
+      "companyId": "elevate-ab-testing",
+      "company": "Elevate A/B Testing",
+      "platform": "Shopify App Store",
+      "rating": 4.9,
+      "reviewCount": 150,
+      "url": "https://apps.shopify.com/elevate-ab-testing",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 0.7,
+        "2": 0,
+        "3": 0.7,
+        "4": 1.3,
+        "5": 97.3
+      },
+      "notes": "Shopify App Store listing shows 4.9 out of 5 from 150 reviews (captured 2026-12-28)."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-28",
+    "pages": [],
+    "counts": {
+      "intelligems": 1,
+      "privy": 1,
+      "klaviyo": 10,
+      "shoplift": 2,
+      "elevate-ab-testing": 1
+    }
+  },
+  "brandLogos": {
+    "intelligems": "",
+    "optimonk": "",
+    "alia": "",
+    "privy": "",
+    "klaviyo": "",
+    "shoplift": "",
+    "elevate-ab-testing": ""
+  },
+  "names": {
+    "cozl-labs": "Cozl Labs",
+    "intelligems": "Intelligems",
+    "optimonk": "OptiMonk",
+    "alia": "Alia",
+    "privy": "Privy",
+    "klaviyo": "Klaviyo",
+    "shoplift": "Shoplift",
+    "elevate-ab-testing": "Elevate A/B Testing"
+  },
+  "profiles": {
+    "cozl-labs": {
+      "model": [
+        "Causal AI / uplift modelling for retail promotions",
+        "리테일 프로모션용 인과 AI·업리프트 모델링"
+      ],
+      "price": [
+        "From 10% of incremental value",
+        "시작가 10% of incremental value"
+      ],
+      "priceUrl": "https://cozl.ai/welcome-discounts",
+      "difference": [
+        "Cozl Labs is a UK causal-AI startup that uses uplift modelling and a digital twin of every customer to show consumer brands which discounts actually change behaviour, and sells Cozl Offers, a Shopify app that personalises Klaviyo welcome discounts.",
+        "코즐 랩스는 고객별 '디지털 트윈'과 업리프트 모델링으로 어떤 할인이 실제로 구매를 바꾸는지 계산해 주는 영국계 인과 AI 스타트업이며, 클라비요 회원가입 폼의 웰컴 할인을 개인화하는 쇼피파이 앱 'Cozl Offers'를 판매한다."
+      ]
+    }
+  },
+  "ownId": "cozl-labs"
+}

@@ -1,0 +1,135 @@
+{
+  "checkedAt": "2026-12-28",
+  "source": "Google Keyword Planner",
+  "sourceUrl": "https://www.wordstream.com/keywords",
+  "readVia": "WordStream Free Keyword Tool (Google Ads search volume), United States, 2026-12-28",
+  "geo": "US",
+  "unit": "monthly searches",
+  "unitKo": "월평균 검색량",
+  "title": {
+    "en": "Top Promotion & Causal AI Searches",
+    "ko": "프로모션·인과 AI 인기 검색어"
+  },
+  "note": "Avg. monthly U.S. Google searches for each term.",
+  "rows": [
+    {
+      "keyword": "causal inference",
+      "keywordKo": "인과 추론",
+      "volume": 6600,
+      "display": "6,600"
+    },
+    {
+      "keyword": "marketing mix modeling",
+      "keywordKo": "마케팅 믹스 모델링",
+      "volume": 2900,
+      "display": "2,900"
+    },
+    {
+      "keyword": "customer data platform",
+      "keywordKo": "고객 데이터 플랫폼",
+      "volume": 2900,
+      "display": "2,900"
+    },
+    {
+      "keyword": "conversion rate optimization",
+      "keywordKo": "전환율 최적화",
+      "volume": 2900,
+      "display": "2,900"
+    },
+    {
+      "keyword": "retention marketing",
+      "keywordKo": "리텐션 마케팅",
+      "volume": 1600,
+      "display": "1,600"
+    },
+    {
+      "keyword": "incrementality testing",
+      "keywordKo": "증분 효과 테스트",
+      "volume": 720,
+      "display": "720"
+    },
+    {
+      "keyword": "causal ai",
+      "keywordKo": "인과 AI",
+      "volume": 720,
+      "display": "720"
+    }
+  ],
+  "measuredNotShown": [
+    {
+      "keyword": "klaviyo",
+      "volume": 90500,
+      "reason": "brand name"
+    },
+    {
+      "keyword": "marketing 4p",
+      "volume": 12100,
+      "reason": "textbook 4P definition term, not promotion measurement"
+    },
+    {
+      "keyword": "causal ai",
+      "volume": 720,
+      "reason": "shown"
+    },
+    {
+      "keyword": "uplift modeling",
+      "volume": 480,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "retail promotion optimization",
+      "volume": 390,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "marketing attribution",
+      "volume": 880,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "abandoned cart email",
+      "volume": 720,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "shopify email marketing",
+      "volume": 1000,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "ai ecommerce personalization",
+      "volume": 720,
+      "reason": "row budget is 7"
+    }
+  ],
+  "excluded": [
+    {
+      "keyword": "conversion rate optimisation",
+      "volume": 49500,
+      "reason": "UK spelling serves as the combined group for CRO variants"
+    },
+    {
+      "keyword": "loyalty platforms",
+      "volume": 6600,
+      "reason": "loyalty programs are not Cozl product language"
+    }
+  ],
+  "seeds": [
+    "causal ai",
+    "causal inference",
+    "uplift modeling",
+    "incrementality testing",
+    "promotion optimization",
+    "marketing mix modeling",
+    "customer data platform",
+    "retention marketing",
+    "ecommerce personalization",
+    "conversion rate optimization",
+    "marketing attribution",
+    "abandoned cart email",
+    "shopify email marketing",
+    "klaviyo email marketing"
+  ],
+  "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-28. Category terms only; no brand names.",
+  "show": 7
+}

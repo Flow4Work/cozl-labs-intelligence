@@ -1,0 +1,115 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Cozl Labs",
+      "domain": "cozl.ai",
+      "visits": 0,
+      "mom": 0,
+      "search": null,
+      "direct": null,
+      "source": "",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Insider",
+      "domain": "useinsider.com",
+      "visits": 1863823,
+      "mom": -3.68,
+      "search": 2.3,
+      "direct": 47.1,
+      "source": "https://vaneform.com/e/useinsider-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Insider One: AI-powered customer engagement and personalisation for retail and ecommerce, choosing offers, journeys and site content per visitor across web, email, SMS and app."
+    },
+    {
+      "name": "Quikly",
+      "domain": "quikly.com",
+      "visits": 1390992,
+      "mom": 15.58,
+      "search": 2.7,
+      "direct": 46.7,
+      "source": "https://vaneform.com/e/quikly-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Urgency-marketing offer platform (Shopify app \"Quikly: Offers That Convert\"): limited-time offers across pop-ups, email and SMS, with built-in A/B testing to prove incremental revenue."
+    },
+    {
+      "name": "Omnisend",
+      "domain": "omnisend.com",
+      "visits": 1193563,
+      "mom": -1.05,
+      "search": 7.7,
+      "direct": 79.3,
+      "source": "https://vaneform.com/e/omnisend-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Ecommerce email, SMS and pop-up builder; its sign-up forms and welcome flows show the first-order discount, the mid-market rival to the Klaviyo forms Cozl Offers plugs into."
+    },
+    {
+      "name": "Braze",
+      "domain": "braze.com",
+      "visits": 629080,
+      "mom": -29.2,
+      "search": 15.2,
+      "direct": 56,
+      "source": "https://vaneform.com/e/braze-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Cross-channel customer engagement platform with BrazeAI decisioning; enterprise retail teams use it to pick which message and offer each shopper receives."
+    },
+    {
+      "name": "Optimizely",
+      "domain": "optimizely.com",
+      "visits": 486834,
+      "mom": -19.45,
+      "search": 13.2,
+      "direct": 54.6,
+      "source": "https://vaneform.com/e/optimizely-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Web experimentation and personalisation platform; ecommerce teams use it to test offers, pricing and page content, the enterprise tier of the A/B testing Intelligems sells."
+    },
+    {
+      "name": "Attentive",
+      "domain": "attentive.com",
+      "visits": 479720,
+      "mom": -11.37,
+      "search": 20.7,
+      "direct": 58.6,
+      "source": "https://vaneform.com/e/attentive-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-powered SMS and email marketing whose sign-up units capture the welcome offer for ecommerce brands, the same welcome-discount moment Cozl Offers personalises in Klaviyo forms."
+    },
+    {
+      "name": "Crazy Egg",
+      "domain": "crazyegg.com",
+      "visits": 213005,
+      "mom": 2.39,
+      "search": 24.9,
+      "direct": 55.1,
+      "source": "https://vaneform.com/e/crazyegg-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Heatmaps, scroll maps and A/B tests for websites; ecommerce teams test welcome offers, pop-ups and landing copy with it before buying a dedicated offer platform."
+    },
+    {
+      "name": "VWO",
+      "domain": "wingify.com",
+      "visits": 192673,
+      "mom": -14.44,
+      "search": 16.4,
+      "direct": 58.7,
+      "source": "https://vaneform.com/e/wingify-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "VWO, Wingify's A/B testing, personalisation and session-analytics suite; ecommerce teams run offer, pricing and on-site experiments in it."
+    }
+  ]
+}

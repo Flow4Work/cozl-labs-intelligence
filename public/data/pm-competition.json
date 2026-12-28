@@ -1,0 +1,194 @@
+{
+  "checkedAt": "2026-12-28",
+  "ownId": "cozl-labs",
+  "title": {
+    "benchmark": {
+      "en": "Product Benchmark",
+      "ko": "제품 벤치마크"
+    },
+    "demand": {
+      "en": "Promotion Search Demand",
+      "ko": "프로모션 검색 수요"
+    }
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "cozl-labs",
+        "name": "Cozl Labs",
+        "own": true
+      },
+      {
+        "id": "lifesight",
+        "name": "Lifesight"
+      },
+      {
+        "id": "mutinex",
+        "name": "Mutinex"
+      },
+      {
+        "id": "prescient-ai",
+        "name": "Prescient AI"
+      }
+    ],
+    "rows": [
+      {
+        "id": "experiments",
+        "label": "Experiment design",
+        "labelKo": "실험설계",
+        "cells": {
+          "cozl-labs": {
+            "v": "partial",
+            "note": "Starts from past promotions; a random holdout sharpens estimates and Cozl shows which promotions to test next, but tests are not auto-designed.",
+            "noteKo": "과거 프로모션으로 시작하며 랜덤 홀드아웃을 쓰면 추정이 정밀해지고 다음 테스트 후보를 제안하지만, 실험을 자동 설계하지는 않음.",
+            "sourceUrl": "https://cozl.ai/"
+          },
+          "lifesight": {
+            "v": "yes",
+            "note": "Geo incrementality tests with synthetic controls and test-power checks on every plan; advanced experiment design from the Precision plan.",
+            "noteKo": "합성 대조군과 검정력 점검을 갖춘 지역 증분 실험을 모든 요금제에 제공하고, 고급 실험 설계는 Precision부터 포함됨.",
+            "sourceUrl": "https://www.lifesight.io/product/incrementality-testing/"
+          },
+          "mutinex": {
+            "v": "partial",
+            "note": "Geo experiments are designed from the MMM and fed back into it, but only for Advanced/Enterprise customers in the US and Australia (early version).",
+            "noteKo": "MMM에서 설계해 다시 모델에 반영하는 지역 실험을 제공하지만, 미국·호주 Advanced/Enterprise 고객의 초기 버전으로 한정됨.",
+            "sourceUrl": "https://mutinex.co/experiments"
+          },
+          "prescient-ai": {
+            "v": "partial",
+            "note": "Does not run tests itself; the validation layer calibrates the MMM with geo-lift, holdout and platform incrementality results.",
+            "noteKo": "실험을 직접 운영하지 않고, 검증 레이어에서 지오리프트·홀드아웃·플랫폼 증분 실험 결과로 MMM을 보정함.",
+            "sourceUrl": "https://prescientai.com/platform/validation"
+          }
+        }
+      },
+      {
+        "id": "mmm",
+        "label": "Marketing mix",
+        "labelKo": "마케팅믹스모델",
+        "cells": {
+          "cozl-labs": {
+            "v": "no",
+            "note": "Measures promotion incrementality at customer level (Level 4 uplift modelling); no channel-level marketing mix model is offered.",
+            "noteKo": "고객 단위 프로모션 증분 측정(업리프트 모델링)만 제공하며, 채널 단위 마케팅 믹스 모델은 없음.",
+            "sourceUrl": "https://cozl.ai/evidence"
+          },
+          "lifesight": {
+            "v": "yes",
+            "note": "Causal MMM estimates how much revenue each online and offline channel causes and where returns flatten.",
+            "noteKo": "인과 MMM으로 온·오프라인 각 채널이 만든 매출과 수익 한계점을 추정함.",
+            "sourceUrl": "https://www.lifesight.io/product/causal-marketing-mix-modeling/"
+          },
+          "mutinex": {
+            "v": "yes",
+            "note": "GrowthOS market mix modeling measures channel contribution with campaign-varying MMM and cross-channel attribution.",
+            "noteKo": "GrowthOS 마켓 믹스 모델링이 캠페인 단위 MMM과 교차 채널 기여 분석으로 채널 기여도를 측정함.",
+            "sourceUrl": "https://mutinex.co/product/growthos"
+          },
+          "prescient-ai": {
+            "v": "yes",
+            "note": "Media mix model measures and optimises toward the incremental impact of every channel across sales channels, including halo effects, updated daily.",
+            "noteKo": "미디어 믹스 모델이 헤일로 효과를 포함해 모든 판매 채널의 채널별 증분 효과를 매일 갱신해 측정·최적화함.",
+            "sourceUrl": "https://prescientai.com/platform/media-mix-model"
+          }
+        }
+      },
+      {
+        "id": "integrations",
+        "label": "Data integrations",
+        "labelKo": "데이터연동",
+        "cells": {
+          "cozl-labs": {
+            "v": "partial",
+            "note": "Read-only CRM, CDP, CMS or data-warehouse connection or CSV upload, plus a Shopify app for Klaviyo stores; no public connector catalogue.",
+            "noteKo": "CRM·CDP·CMS·데이터웨어하우스 읽기 전용 연결이나 CSV 업로드, Klaviyo 스토어용 Shopify 앱을 제공하나 공개된 커넥터 목록은 없음.",
+            "sourceUrl": "https://cozl.ai/"
+          },
+          "lifesight": {
+            "v": "yes",
+            "note": "Lifesight-maintained native connectors, Snowflake and BigQuery sources, plus API, BI export and reverse ETL.",
+            "noteKo": "Lifesight가 관리하는 네이티브 커넥터와 Snowflake·BigQuery 소스, API·BI 내보내기·리버스 ETL을 지원함.",
+            "sourceUrl": "https://www.lifesight.io/integrations/"
+          },
+          "mutinex": {
+            "v": "yes",
+            "note": "DataOS connects ad platforms natively and uses agents to structure manual data, not just APIs, with built-in validation.",
+            "noteKo": "DataOS는 광고 플랫폼을 기본 연동하고 API뿐 아니라 수동 데이터도 에이전트로 정리하며 검증 기능을 내장함.",
+            "sourceUrl": "https://mutinex.co/product/dataos"
+          },
+          "prescient-ai": {
+            "v": "yes",
+            "note": "\"112 integrations\" with one-click setup for every channel; pricing says every subscription includes all 112 integrations.",
+            "noteKo": "112개 연동을 원클릭으로 설정하며, 가격 안내에 따르면 모든 구독에 112개 연동이 포함됨.",
+            "sourceUrl": "https://prescientai.com/integrations"
+          }
+        }
+      },
+      {
+        "id": "forecast",
+        "label": "Budget forecasting",
+        "labelKo": "예산예측·최적화",
+        "cells": {
+          "cozl-labs": {
+            "v": "partial",
+            "note": "Simulates draft campaigns to show response rate, revenue and discount spend before sending; no channel budget or scenario optimiser described.",
+            "noteKo": "발송 전 초안 캠페인의 응답률·매출·할인 지출을 시뮬레이션하지만, 채널 예산·시나리오 최적화 도구는 설명되지 않음.",
+            "sourceUrl": "https://cozl.ai/try"
+          },
+          "lifesight": {
+            "v": "yes",
+            "note": "Scenario planning compares budget plans side by side with forecast ranges; budget optimization is included from the Precision plan.",
+            "noteKo": "시나리오 플래닝으로 예산안을 예측 범위와 함께 비교하고, 예산 최적화는 Precision 요금제부터 포함됨.",
+            "sourceUrl": "https://www.lifesight.io/product/planning-forecasting/"
+          },
+          "mutinex": {
+            "v": "yes",
+            "note": "Budget scenario planning models different allocations and projected outcomes before spend, alongside forecasting and optimization.",
+            "noteKo": "예산 시나리오 플래닝으로 지출 전 다양한 배분과 예상 결과를 모델링하며 예측·최적화 기능을 함께 제공함.",
+            "sourceUrl": "https://mutinex.co/product/growthos"
+          },
+          "prescient-ai": {
+            "v": "yes",
+            "note": "Forecasts revenue, ROAS and CAC for any fixed- or flexible-budget scenario at channel, tactic and campaign level, with confidence intervals.",
+            "noteKo": "채널·전술·캠페인 단위로 고정·변동 예산 시나리오의 매출·ROAS·CAC를 신뢰구간과 함께 예측함.",
+            "sourceUrl": "https://prescientai.com/platform/optimization"
+          }
+        }
+      },
+      {
+        "id": "selfserve",
+        "label": "Self-serve & trial",
+        "labelKo": "셀프서브·무료체험",
+        "cells": {
+          "cozl-labs": {
+            "v": "yes",
+            "note": "Free trial signup and free savings calculator on /try; Cozl Offers charges $0 a month and 10% of the incremental value it creates.",
+            "noteKo": "/try에서 무료 체험 신청과 무료 절감 계산기를 제공하고, Cozl Offers는 월 $0에 증분 가치의 10%만 과금함.",
+            "sourceUrl": "https://cozl.ai/try"
+          },
+          "lifesight": {
+            "v": "no",
+            "note": "Plans are annual subscriptions scoped through a demo; the \"Try for Free\" link goes to a separate Measurement Gap Calculator, not a trial.",
+            "noteKo": "요금제는 데모를 거쳐 범위를 정하는 연간 구독이며, \"Try for Free\" 링크는 체험이 아닌 별도 측정 갭 계산기로 연결됨.",
+            "sourceUrl": "https://www.lifesight.io/pricing/"
+          },
+          "mutinex": {
+            "v": "no",
+            "note": "Entry is Request a Demo; no self-serve signup, free trial, free tier or published pricing was found on the official product pages checked.",
+            "noteKo": "진입 경로는 데모 신청이며, 확인한 공식 제품 페이지에서 셀프 가입·무료 체험·무료 요금제·공개 가격을 찾을 수 없음.",
+            "sourceUrl": "https://mutinex.co/product/growthos"
+          },
+          "prescient-ai": {
+            "v": "no",
+            "note": "Pricing is customised per brand and booked through a demo; built for brands spending $100K+ a month on advertising, on annual contracts.",
+            "noteKo": "브랜드별 맞춤 견적으로 데모를 통해 안내하며, 월 광고비 $10만 이상 브랜드 대상 연간 계약만 제공함.",
+            "sourceUrl": "https://prescientai.com/pricing"
+          }
+        }
+      }
+    ]
+  },
+  "basis": "Every cell comes from an official page fetched on 2026-12-28 (see cells.<company>.sourceUrl). yes = stated on an official page; partial = offered with a named limitation; no = not offered on the official pages checked.",
+  "note": "Lifesight, Mutinex and Prescient AI are the closest well-known, active causal-measurement platforms to Cozl Labs with complete public product pages: all measure incremental impact for consumer brands, and Lifesight runs dedicated restaurant/QSR, grocery and travel & hospitality solutions. Measured (paid-media-only enterprise focus) and INCRMNTI (domain unreachable on 2026-12-28) were passed over."
+}

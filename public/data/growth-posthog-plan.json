@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "priority_plan_created",
+      "CEO priority list saved with an owner and a deadline for each item",
+      "server",
+      "quarter,priority_count"
+    ],
+    [
+      "leadership_meeting_held",
+      "Weekly leadership meeting marked as held",
+      "server",
+      "week,actions_open"
+    ],
+    [
+      "action_item_logged",
+      "New action item added to the decision log",
+      "server",
+      "owner,source,due_days"
+    ],
+    [
+      "action_item_closed",
+      "Action item marked done or dropped",
+      "server",
+      "owner,days_open"
+    ],
+    [
+      "pilot_target_added",
+      "Brand added to the pilot target list",
+      "client",
+      "segment,fit_score"
+    ],
+    [
+      "pilot_outreach_sent",
+      "Outreach email sent to a target brand",
+      "server",
+      "email_angle,variant"
+    ],
+    [
+      "briefing_shared",
+      "Briefing document sent to a customer, advisor or investor",
+      "server",
+      "audience,channel"
+    ],
+    [
+      "pilot_started",
+      "Brand agrees success criteria and the data connection begins",
+      "server",
+      "brand_tier,source"
+    ],
+    [
+      "holdout_test_launched",
+      "Holdout test goes live with a pilot brand",
+      "server",
+      "offer_type,control_share"
+    ],
+    [
+      "pilot_converted",
+      "Pilot signs a paid next step",
+      "server",
+      "brand_tier,contract_value"
+    ],
+    [
+      "investor_update_sent",
+      "Monthly investor update emailed",
+      "server",
+      "month,recipients"
+    ],
+    [
+      "weekly_digest_sent",
+      "Weekly metrics digest posted to the team",
+      "client",
+      "week,channel"
+    ]
+  ]
+}

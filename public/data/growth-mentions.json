@@ -1,0 +1,568 @@
+{
+  "checkedAt": "2026-12-28",
+  "contentPages": [
+    [
+      "Home — Give discounts without eroding your margin",
+      "홈 — 마진을 깎지 않고 할인하기",
+      "https://cozl.ai/"
+    ],
+    [
+      "How it works — A digital twin of every customer",
+      "작동 방식 — 고객별 디지털 트윈",
+      "https://cozl.ai/digital-twins"
+    ],
+    [
+      "Welcome discounts for Shopify and Klaviyo (Cozl Offers)",
+      "쇼피파이·클라비요 웰컴 할인 (Cozl Offers)",
+      "https://cozl.ai/welcome-discounts"
+    ],
+    [
+      "Evidence — the research behind incremental sales",
+      "근거 — 증분 매출 뒤의 연구",
+      "https://cozl.ai/evidence"
+    ],
+    [
+      "Try it free — simulate your campaign",
+      "무료 체험 — 캠페인 시뮬레이션",
+      "https://cozl.ai/try"
+    ],
+    [
+      "Research programme for agencies",
+      "에이전시 리서치 프로그램",
+      "https://cozl.ai/research"
+    ],
+    [
+      "What 6,422 Shopify brands offer as a welcome discount",
+      "쇼피파이 6,422개 브랜드의 웰컴 할인 조사",
+      "https://cozl.ai/research/welcome-discount-survey"
+    ],
+    [
+      "Free tools — savings and holdout calculators",
+      "무료 도구 — 절감액·홀드아웃 계산기",
+      "https://cozl.ai/tools"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Intelligems",
+      "price": "$69/mo",
+      "free": [
+        "Shopify-native A/B testing and price/offer personalisation; the closest Shopify comparable and one Cozl itself cites (Cozl says its plans start at $24–69/mo).",
+        "쇼피파이 전용 A/B 테스트·가격/오퍼 개인화 앱. 코즐이 직접 비교 대상으로 인용한 가장 가까운 쇼피파이 네이티브 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.intelligems.io/pricing",
+      "note": [
+        "Shopify-native A/B testing and price/offer personalisation; the closest Shopify comparable and one Cozl itself cites (Cozl says its plans start at $24–69/mo).",
+        "쇼피파이 전용 A/B 테스트·가격/오퍼 개인화 앱. 코즐이 직접 비교 대상으로 인용한 가장 가까운 쇼피파이 네이티브 경쟁자."
+      ]
+    },
+    {
+      "name": "Privy",
+      "price": "$30/mo",
+      "free": [
+        "Email, SMS and pop-up marketing for ecommerce; popups and welcome offers overlap with Cozl Offers (Cozl cites Privy at $24/mo, Privy's own page says from $30/month).",
+        "이커머스용 이메일·SMS·팝업 마케팅. 팝업과 웰컴 오퍼 영역이 Cozl Offers와 겹친다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.privy.com/pricing",
+      "note": [
+        "Email, SMS and pop-up marketing for ecommerce; popups and welcome offers overlap with Cozl Offers (Cozl cites Privy at $24/mo, Privy's own page says from $30/month).",
+        "이커머스용 이메일·SMS·팝업 마케팅. 팝업과 웰컴 오퍼 영역이 Cozl Offers와 겹친다."
+      ]
+    },
+    {
+      "name": "Wisepops",
+      "price": "€599/mo",
+      "free": [
+        "AI traffic activation and pop-up/onsite channel platform; public pricing starts at €599 a month for up to 1M pageviews.",
+        "AI 트래픽 활성화·팝업(온사이트 채널) 플랫폼. 공개 가격은 월 599유로(월 100만 페이지뷰)부터."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.wisepops.com/pricing",
+      "note": [
+        "AI traffic activation and pop-up/onsite channel platform; public pricing starts at €599 a month for up to 1M pageviews.",
+        "AI 트래픽 활성화·팝업(온사이트 채널) 플랫폼. 공개 가격은 월 599유로(월 100만 페이지뷰)부터."
+      ]
+    },
+    {
+      "name": "Justuno",
+      "price": "$59/mo",
+      "free": [
+        "Pop-up and visitor-identification app for email/SMS list growth; plans from $59/month.",
+        "이메일·SMS 리스트 성장을 위한 팝업·방문자 식별 앱. 월 59달러부터."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.justuno.com/pricing",
+      "note": [
+        "Pop-up and visitor-identification app for email/SMS list growth; plans from $59/month.",
+        "이메일·SMS 리스트 성장을 위한 팝업·방문자 식별 앱. 월 59달러부터."
+      ]
+    },
+    {
+      "name": "Measured",
+      "price": "—",
+      "free": [
+        "Marketing attribution and incrementality testing (holdout/geo experiments) — the measurement-led alternative to Cozl's uplift modelling.",
+        "마케팅 기여도 측정·증분 실험(홀드아웃/지역 실험) 플랫폼. 코즐의 업리프트 모델링과 같은 '증분 측정'을 노리는 대안."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://measured.com/",
+      "note": [
+        "Marketing attribution and incrementality testing (holdout/geo experiments) — the measurement-led alternative to Cozl's uplift modelling.",
+        "마케팅 기여도 측정·증분 실험(홀드아웃/지역 실험) 플랫폼. 코즐의 업리프트 모델링과 같은 '증분 측정'을 노리는 대안."
+      ]
+    },
+    {
+      "name": "Lifesight",
+      "price": "—",
+      "free": [
+        "Agentic unified marketing measurement platform combining causal MMM, incrementality testing and attribution.",
+        "인과 MMM, 증분 실험, 어트리뷰션을 하나로 묶은 에이전틱 마케팅 측정 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.lifesight.io/pricing",
+      "note": [
+        "Agentic unified marketing measurement platform combining causal MMM, incrementality testing and attribution.",
+        "인과 MMM, 증분 실험, 어트리뷰션을 하나로 묶은 에이전틱 마케팅 측정 플랫폼."
+      ]
+    },
+    {
+      "name": "Sellforte",
+      "price": "$1,900/mo",
+      "free": [
+        "MMM, incrementality testing and attribution for retail & ecommerce brands; its pricing calculator lists Incrementality Testing at $1,900/mo for $300k monthly media spend.",
+        "리테일·이커머스 브랜드용 MMM·증분 실험·어트리뷰션 플랫폼. 가격 계산기 기준 월 미디어비 30만 달러일 때 증분 실험 모듈 월 1,900달러."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.sellforte.com/pricing",
+      "note": [
+        "MMM, incrementality testing and attribution for retail & ecommerce brands; its pricing calculator lists Incrementality Testing at $1,900/mo for $300k monthly media spend.",
+        "리테일·이커머스 브랜드용 MMM·증분 실험·어트리뷰션 플랫폼. 가격 계산기 기준 월 미디어비 30만 달러일 때 증분 실험 모듈 월 1,900달러."
+      ]
+    },
+    {
+      "name": "Recast",
+      "price": "—",
+      "free": [
+        "Planning and analysis infrastructure: Causal MMM plus GeoLift incrementality measurement.",
+        "인과 MMM과 GeoLift 증분 측정을 제공하는 마케팅 분석 인프라."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://getrecast.com/",
+      "note": [
+        "Planning and analysis infrastructure: Causal MMM plus GeoLift incrementality measurement.",
+        "인과 MMM과 GeoLift 증분 측정을 제공하는 마케팅 분석 인프라."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Are you sending discounts to people who've bought anyway? (r/Klaviyo)",
+        "Are you sending discounts to people who've bought anyway? (r/Klaviyo)"
+      ],
+      "url": "https://www.reddit.com/r/Klaviyo/comments/1y18wfg/are_you_sending_discounts_to_people_who_wouldve/",
+      "note": [
+        "A Klaviyo community post urges merchants to segment profiles that never use a discount code, echoing Cozl's pitch that blanket 20%-off offers give away margin to people who would have bought anyway.",
+        "할인 코드를 한 번도 쓰지 않은 프로필을 세그먼트로 나눠 보라고 권하는 Klaviyo 커뮤니티 글. 모두에게 뿌리는 20% 할인이 어차피 살 사람에게 마진을 내주는 것이라는 Cozl의 주장과 같은 문제의식."
+      ]
+    },
+    {
+      "title": [
+        "Tested four abandoned cart email sequence cadences. The fastest opener won until I added a holdout (r/ecommerce)",
+        "Tested four abandoned cart email sequence cadences. The fastest opener won until I added a holdout (r/ecommerce)"
+      ],
+      "url": "https://www.reddit.com/r/ecommerce/comments/1xn4elr/tested_four_abandoned_cart_email_sequence/",
+      "note": [
+        "A merchant ran four abandoned-cart cadences and found the winner's edge fell from about 18% to about 4% once a Klaviyo holdout was added, showing attributed recovery is not incremental.",
+        "한 판매자가 장바구니 이탈 이메일 4개 시퀀스를 테스트한 결과, Klaviyo 홀드아웃을 넣자 우승 시퀀스의 우위가 약 18%에서 약 4%로 줄었다는 글. 기여된 회수율과 증분은 다르다는 점을 보여 준다."
+      ]
+    },
+    {
+      "title": [
+        "Customers only buy when I offer a discount (r/ShopifyeCommerce)",
+        "Customers only buy when I offer a discount (r/ShopifyeCommerce)"
+      ],
+      "url": "https://www.reddit.com/r/ShopifyeCommerce/comments/1wsbl60/customers_only_buy_when_i_offer_a_discount/",
+      "note": [
+        "A store owner asks how to stop training customers to wait for 10–15% codes and wonders about discounting only people close to buying.",
+        "고객이 10~15% 할인 코드를 기다리도록 길들여지는 것을 어떻게 멈출지, 구매 직전인 사람에게만 할인을 주는 방법은 없는지 묻는 스토어 운영자 글."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/cozl-ai",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/company/cozl-labs",
+      "kind": [
+        "Startup job profile",
+        "스타트업 채용 프로필"
+      ]
+    },
+    {
+      "name": "Companies House (UK registry)",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/17111351",
+      "kind": [
+        "Company registry",
+        "영국 기업 등기"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Show the savings estimate before signup",
+        "가입 전에 절감액 추정 보여주기"
+      ],
+      "body": [
+        "The homepage calculator asks visitors to answer four questions and print a receipt, then sends them to the free tool for a tailored figure. The most persuasive number, the savings specific to their business, only appears after a signup.",
+        "홈페이지 계산기는 네 가지 질문에 답해 영수증을 출력하게 한 뒤, 맞춤 수치는 무료 도구에서 보라고 안내한다. 가장 설득력 있는 숫자인 자기 사업의 절감액이 가입 뒤에야 나온다."
+      ],
+      "hypothesis": [
+        "Showing a tailored annual saving estimate on the page, before asking for an email, will raise free-trial starts because the value is visible first.",
+        "이메일을 묻기 전에 맞춤 연간 절감 추정치를 화면에 보여주면 가치를 먼저 보게 되므로 무료 체험 시작이 늘 것이다."
+      ],
+      "test": [
+        "A/B on the calculator result: current link to the free tool versus an inline estimate shown first with email capture after it. 4 weeks, 50/50 split, at least 3,000 calculator completions per arm.",
+        "계산기 결과 화면 A/B: 현재의 무료 도구 링크 대신 화면 안에 추정치를 먼저 보여주고 그 뒤에 이메일을 받는 안. 4주, 50/50 분할, 그룹당 계산기 완료 3,000건 이상."
+      ],
+      "kpi": [
+        "Free-trial starts per 1,000 calculator completions",
+        "계산기 완료 1,000건당 무료 체험 시작 수"
+      ],
+      "guardrail": [
+        "Homepage bounce rate must not rise by more than 2 points",
+        "홈페이지 이탈률이 2포인트 이상 오르면 안 됨"
+      ],
+      "evidence": {
+        "audit": [
+          "calculator-gate",
+          "cta-microcopy"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "roi"
+        ],
+        "pages": [
+          0,
+          2
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Lead the hero with the wasted spend",
+        "첫 화면에서 낭비 할인부터 말하기"
+      ],
+      "body": [
+        "The hero leads with 'Give discounts without eroding your margin' and explains digital twins before naming the buyer's problem. The simpler promise, that discounts go to people who would have bought anyway, and the 46% statistic appear further down.",
+        "첫 화면은 '마진을 깎지 않고 할인하기'로 시작해, 구매자의 문제를 말하기 전에 디지털 트윈을 먼저 설명한다. 어차피 살 사람에게 할인이 간다는 더 단순한 약속과 46% 통계는 아래쪽에 있다."
+      ],
+      "hypothesis": [
+        "A hero that opens with the wasted-discount problem and the 46% proof point will hold more first-time brand visitors and send more of them to the calculator.",
+        "낭비되는 할인 문제와 46% 근거로 시작하는 첫 화면이 처음 온 브랜드 방문자를 더 오래 붙잡고 더 많이 계산기로 보낼 것이다."
+      ],
+      "test": [
+        "Homepage hero A/B: current headline versus problem-first headline with the 46% statistic. 4 weeks, 50/50 split, 10,000 sessions per arm.",
+        "홈페이지 첫 화면 A/B: 현재 헤드라인 대 문제 제기형 헤드라인에 46% 통계를 붙인 안. 4주, 50/50 분할, 그룹당 세션 10,000건."
+      ],
+      "kpi": [
+        "Hero to calculator click-through rate",
+        "첫 화면에서 계산기로 가는 클릭률"
+      ],
+      "guardrail": [
+        "Newsletter signup rate stays equal or better",
+        "뉴스레터 구독률이 같거나 높아야 함"
+      ],
+      "evidence": {
+        "audit": [
+          "hero-clarity",
+          "value-prop-above-fold"
+        ],
+        "reviewTopics": [
+          "messaging"
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Add a pricing page for the welcome discount app",
+        "웰컴 할인 앱 가격 페이지 추가"
+      ],
+      "body": [
+        "The Shopify and Klaviyo welcome discount page explains the model as zero a month plus 10% of incremental value, inside a long page, and the footer has no pricing link. Buyers who compare costs first have nothing short to read.",
+        "쇼피파이·클라비요 웰컴 할인 페이지는 월 0원에 증분 가치의 10%라는 모델을 긴 페이지 안에서 설명하고, 푸터에는 가격 링크가 없다. 비용을 먼저 비교하는 구매자가 짧게 읽을 자료가 없다."
+      ],
+      "hypothesis": [
+        "A short standalone pricing page with a worked example, linked from the footer, will increase demo and trial requests from cost-first buyers.",
+        "계산 예시가 있는 짧은 가격 페이지를 따로 만들고 푸터에서 연결하면 비용을 먼저 보는 구매자의 데모·체험 신청이 늘 것이다."
+      ],
+      "test": [
+        "Footer link A/B for 6 weeks, 50/50: current footer versus one with a Pricing link to the new page; compare demo requests per 1,000 visits.",
+        "6주간 푸터 링크 A/B, 50/50: 현재 푸터 대 새 가격 페이지로 가는 가격 링크를 넣은 푸터. 방문 1,000건당 데모 신청 수 비교."
+      ],
+      "kpi": [
+        "Demo requests per 1,000 pricing page visits",
+        "가격 페이지 방문 1,000건당 데모 신청 수"
+      ],
+      "guardrail": [
+        "No drop in trial starts from the welcome discounts page",
+        "웰컴 할인 페이지의 체험 시작 수 감소 없음"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-page-missing",
+          "footer-nav"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "fees"
+        ],
+        "pages": [
+          3,
+          4
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Give agencies a short landing page",
+        "에이전시용 짧은 랜딩 페이지 만들기"
+      ],
+      "body": [
+        "The research programme pays agencies $1,000 for every client trial, but the offer sits on a long research page whose buttons are 'Apply to join' and 'Explore the demo'. A busy agency owner cannot see the offer and the steps at a glance.",
+        "연구 프로그램은 고객사 체험 1건마다 에이전시에 1,000달러를 지급하지만, 제안은 'Apply to join', 'Explore the demo' 버튼이 있는 긴 연구 페이지에 묻혀 있다. 바쁜 에이전시 대표가 제안과 절차를 한눈에 보기 어렵다."
+      ],
+      "hypothesis": [
+        "A dedicated page that leads with the $1,000 offer and the three steps will increase completed agency applications.",
+        "1,000달러 제안과 세 단계 절차를 앞세운 전용 페이지가 에이전시 신청 완료를 늘릴 것이다."
+      ],
+      "test": [
+        "New agency landing page versus the current research page, 50/50 traffic split from footer and blog links for 5 weeks.",
+        "새 에이전시 랜딩 페이지 대 현재 연구 페이지. 푸터와 블로그 링크에서 5주간 50/50 분할."
+      ],
+      "kpi": [
+        "Completed agency applications per 500 page visits",
+        "페이지 방문 500건당 에이전시 신청 완료 수"
+      ],
+      "guardrail": [
+        "Unqualified applications stay under 40 percent",
+        "부적합 신청 비율 40% 미만 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "agency-offer-buried"
+        ],
+        "reviewTopics": [
+          "partnerships"
+        ],
+        "pages": [
+          5
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Publish a propensity versus uplift page",
+        "성향 예측 대 업리프트 비교 페이지 발행"
+      ],
+      "body": [
+        "Propensity versus uplift and the four levels of measurement are already explained in guides and on the evidence page, but the comparison sits inside longer articles rather than on one page built around the comparison.",
+        "성향 예측과 업리프트의 차이, 네 단계 측정법은 이미 가이드와 근거 페이지에서 설명하지만, 비교 내용이 비교 자체를 주제로 한 한 페이지가 아니라 긴 글 안에 들어 있다."
+      ],
+      "hypothesis": [
+        "A standalone comparison page with a table, the 46% statistic and the DoorDash result will earn organic visits from growth and finance leads comparing methods.",
+        "표와 46% 통계, 도어대시 결과를 담은 단독 비교 페이지가 방법을 비교하는 그로스·재무 담당자의 검색 유입을 얻을 것이다."
+      ],
+      "test": [
+        "Publish the page with two title and meta variants rotated every 2 weeks over 8 weeks; compare click-through and scroll depth between variants.",
+        "페이지를 발행하고 제목·메타 두 가지 안을 2주마다 바꿔 8주간 운영하며, 안별 클릭률과 스크롤 깊이를 비교."
+      ],
+      "kpi": [
+        "Organic sessions to the comparison page",
+        "비교 페이지 유기 세션 수"
+      ],
+      "guardrail": [
+        "Page bounce rate stays under 65 percent",
+        "페이지 이탈률 65% 미만 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "seo-comparison-gap"
+        ],
+        "reviewTopics": [
+          "education"
+        ],
+        "pages": [
+          6,
+          7
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#475569",
+      "match": "cozl|cozl labs|cozl offers"
+    },
+    {
+      "id": "uplift-modelling",
+      "name": [
+        "Uplift modelling",
+        "업리프트 모델링"
+      ],
+      "color": "#6d28d9",
+      "match": "uplift|causal|incremental|incrementality|digital twin|persuadable"
+    },
+    {
+      "id": "measurement",
+      "name": [
+        "Holdout and measurement",
+        "홀드아웃·측정"
+      ],
+      "color": "#0e7490",
+      "match": "holdout|hold-out|control group|a\\/b test|propensity|attribution|measurement"
+    },
+    {
+      "id": "discount-waste",
+      "name": [
+        "Discount waste",
+        "할인 낭비"
+      ],
+      "color": "#b45309",
+      "match": "discount waste|wasted discount|discount spend|promotion spend|discount roi|discount margin|promo p&l"
+    },
+    {
+      "id": "shopify-klaviyo",
+      "name": [
+        "Shopify and Klaviyo",
+        "쇼피파이·클라비요"
+      ],
+      "color": "#be123c",
+      "match": "shopify|klaviyo|welcome discount|welcome code|welcome offer|first-order|d2c|ecommerce"
+    },
+    {
+      "id": "retail-seasonal",
+      "name": [
+        "Retail and seasonal",
+        "리테일·시즌"
+      ],
+      "color": "#0369a1",
+      "match": "black friday|christmas|boxing day|holiday|seasonal|retail|grocery|qsr|restaurant|airline"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#94a3b8",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "uplift-modelling",
+    "measurement",
+    "discount-waste",
+    "shopify-klaviyo",
+    "retail-seasonal",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}
